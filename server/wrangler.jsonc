@@ -16,9 +16,12 @@
   "durable_objects": { "bindings": [{ "name": "API_DO", "class_name": "ApiDO" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ApiDO"] }],
 
-  // Create first:  wrangler r2 bucket create portfolio-media   |   wrangler kv namespace create RATE_LIMIT
-  "kv_namespaces": [{ "binding": "RATE_LIMIT", "id": "REPLACE_WITH_KV_ID" }],
+  "kv_namespaces": [{ "binding": "RATE_LIMIT", "id": "PASTE_KV_ID_HERE" }],
 
   // Non-secret config. Secrets: wrangler secret put MONGODB_URI / IP_HASH_SECRET
-  "vars": { "NODE_ENV": "production", "CLIENT_ORIGIN": "https://YOUR-DOMAIN", "PUBLIC_URL": "https://YOUR-DOMAIN" }
+  "vars": {
+    "NODE_ENV": "production",
+    "CLIENT_ORIGIN": "https://rohan-portfolio.rohankushwaha1432.workers.dev,https://rohankushwaha.com.np,https://www.rohankushwaha.com.np",
+    "PUBLIC_URL": "https://rohankushwaha.com.np"
+  }
 }
