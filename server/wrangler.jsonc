@@ -16,7 +16,6 @@
   "durable_objects": { "bindings": [{ "name": "API_DO", "class_name": "ApiDO" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ApiDO"] }],
 
-  "kv_namespaces": [{ "binding": "RATE_LIMIT", "id": "PASTE_KV_ID_HERE" }],
 
   // Non-secret config. Secrets: wrangler secret put MONGODB_URI / IP_HASH_SECRET
   "vars": {
