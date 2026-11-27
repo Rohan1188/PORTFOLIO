@@ -1,3 +1,9 @@
+
+export const disabledDriver = () => ({
+  async put() { const e = new Error("File uploads are not enabled yet."); e.status = 503; throw e; },
+  async get() { return null; },
+  async delete() {},
+});
 // Object storage behind one interface: local disk for development, Cloudflare R2 in production.
 let impl;
 

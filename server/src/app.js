@@ -36,7 +36,7 @@ export function createApp() {
       for (const i of err.issues) fields[i.path.join(".") || "_"] = i.message;
       return res.status(400).json({ error: "Please fix the highlighted fields.", fields });
     }
-    if (err?.name === "CastError") return res.status(400).json({ error: "Invalid id." });
+if (err?.status === 503) return res.status(503).json({ error: err.message });
     if (err?.code === 11000) return res.status(409).json({ error: "That value already exists." });
     if (err?.type === "entity.parse.failed") return res.status(400).json({ error: "Invalid JSON." });
     console.error(err);
