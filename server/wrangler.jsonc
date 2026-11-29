@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "rohan-portfolio",
+  "name": "portfolio",
   "main": "src/worker.js",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": ["nodejs_compat", "enable_nodejs_http_server_modules"],
@@ -22,7 +22,7 @@
   // Non-secret config. Secrets: wrangler secret put MONGODB_URI / IP_HASH_SECRET
   "vars": {
     "NODE_ENV": "production",
-    "CLIENT_ORIGIN": "https://rohan-portfolio.rohankushwaha1432.workers.dev,https://rohankushwaha.com.np,https://www.rohankushwaha.com.np",
+    "CLIENT_ORIGIN": "https://portfolio.rohankushwaha1432.workers.dev,https://rohankushwaha.com.np,https://www.rohankushwaha.com.np",
     "PUBLIC_URL": "https://rohankushwaha.com.np"
   }
 }
